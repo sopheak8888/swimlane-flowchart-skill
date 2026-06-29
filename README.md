@@ -52,6 +52,21 @@ root — copy or symlink it where you work:
 ln -sf "$PWD/AGENTS.md" /path/to/your/project/AGENTS.md
 ```
 
+### OpenCode
+OpenCode auto-loads `AGENTS.md` from the working directory (and global rules from
+`~/.config/opencode/AGENTS.md`). Symlink it:
+```bash
+mkdir -p ~/.config/opencode
+ln -sf "$PWD/AGENTS.md" ~/.config/opencode/AGENTS.md
+```
+
+### Antigravity
+Antigravity reads `AGENTS.md` for project/global rules. Link the root file:
+```bash
+mkdir -p ~/.antigravity
+ln -sf "$PWD/AGENTS.md" ~/.antigravity/AGENTS.md
+```
+
 ### Cursor / Windsurf / other agents
 Any agent supporting an `AGENTS.md` or rules file: point it at `skill/SKILL.md`. The
 root `AGENTS.md` already does this in one line.
